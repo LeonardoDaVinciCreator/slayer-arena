@@ -1,4 +1,8 @@
 # 🎮 Прототип игры в жанре auto-survivor в стиле Vampire Survivors. 
+### ▶️ Попробовать в браузере (itch.io)
+👉 [https://leonardodidavinci.itch.io/slayer-arena](https://leonardodidavinci.itch.io/slayer-arena)
+
+---
 
 ## 📑 Содержание
 - [📌 Описание проекта](#-описание-проекта)
